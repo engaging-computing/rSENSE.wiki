@@ -61,6 +61,7 @@ When merging a pull request...
 <li>cd rSENSE</li>
 <li>git status</li>
 <li>git checkout <uncommitted files></li>
+<li>Run git pull --tags
 <li>git checkout v.4.0 (last release tag)</li>
 <li>cd ..</li>
 <li>Run ./deploy.rb v4.1 (current release tag)</li>
