@@ -12,3 +12,6 @@ If you find a bug with the website, please see our guide on [[Reporting an Issue
 
 ### Installing Server ###
 If you need want to install your own local copy of rSENSE, we have a guide on [[Installing an rSENSE server]].
+
+### API Documentation ###
+You can find the documentation for version 1.0 of our API [here](http://isenseproject.org/api/v1/docs).
