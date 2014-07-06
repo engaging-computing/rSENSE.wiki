@@ -1,1 +1,0 @@
-[API Documentation](http://isenseproject.org/api/v1/docs)
