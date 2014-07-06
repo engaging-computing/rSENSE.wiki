@@ -39,5 +39,5 @@ To add a new issue to iSENSE you'll want to gather the following information.
 *If you know the testing procedure, append this and add step-by-step instructions on how to test the issue:*
 
 ```
-### Testers
+### Testers:
 ```
