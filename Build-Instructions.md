@@ -57,7 +57,8 @@ $ git pull origin master
 $ logout
 ```
 
-<b>III. Mobile people do testing</b><br>
+## III. Testing
+Everyone in the lab is a tester. The basic tests are in a Google Doc in rSENSE Testing/rSENSE Manual Tests. The specific tests can be form here: http://rsense-dev.cs.uml.edu/testing
 
 <b>IV. Post-testing</b><br>
 <ol>
