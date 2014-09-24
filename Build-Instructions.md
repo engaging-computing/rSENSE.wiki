@@ -81,7 +81,7 @@ $ cd ..
 
 10) Release! v#.# is the version number of this release.
 ```
-./deploy.rb v#.#
+$ ./deploy.rb v#.#
 ```
 
 11) Poke fun at live to make sure stuff works.
