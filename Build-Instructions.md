@@ -89,7 +89,7 @@ $ ./deploy.rb v#.#
 <hr>
 
 #### Dev
-[http://rsense-dev.cs.uml.edu/](rsense-dev.cs.uml.edu)
+[rsense-dev.cs.uml.edu](http://rsense-dev.cs.uml.edu/)
 
 #### Live
-[http://isenseproject.org/](isenseproject.org])
+[isenseproject.org](http://isenseproject.org/)
