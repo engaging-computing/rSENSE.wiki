@@ -30,29 +30,29 @@ When merging a pull request...
 <li>Make a note to testers if what needs to be tested is not obvious.</li>
 </ol>
 
-<b>II. Push to dev</b>
+## II. Push to dev
 
-1. ssh into dev.
+1) ssh into dev.
 ```
 $ ssh rsense@rsense-dev.cs.uml.edu
 ```
 
-2. cd into the rSENSE repo.
+2) cd into the rSENSE repo.
 ```
 $ cd rSENSE
 ```
 
-3. Check for any files that have not yet been committed. Check with Jim or Jeremy on these files.
+3) Check for any files that have not yet been committed. Check with Jim or Jeremy on these files.
 ```
 $ git status
 ```
 
-4. Pull the latest version of master.
+4) Pull the latest version of master.
 ```
-$ git pull origin master=
+$ git pull origin master
 ```
 
-5. Logout of dev.
+5) Logout of dev.
 ```
 $ logout
 ```
