@@ -2,33 +2,8 @@ Last Updated: September 24, 2013
 
 <hr>
 
-**I. Merging Pull Requests** <br>
-Merge pull requests throughout the week. Merge pull requests in the order they were created. Also, if someone makes a pull request, it is fair game to pull. This means that no one should be making a pull request unless it is 100% ready to be pulled.
-
-When merging a pull request...
-<ol>
-<li>Check if pull request is pushed to master (isensedev:master).
-<ul>
-<li>Should say something like, “gitusername wants to merge x commits into isensedev:master from gitusername:branchname”</li>
-</ul>
-</li>
-<li>Verify pull request passes tests on Travis.
-<ul>
-<li>On the GitHub issue, red box means fail, green box means pass, and yellow box means in process.</li>
-<li>This information is also on Travis (https://travis-ci.org/). Sign in using GitHub credentials and go to isenseDev/rSENSE repository.</li>
-</ul>
-</li>
-<li>If pull request does NOT pass tests on Travis, click the job on Travis and determine what went wrong. Write a top level comment or add a comment on a specific line in the pull request to alert the person who the coded it to fix the problem OR fix it yourself. STOP HERE.</li>
-<li>If pull request does pass, verify the code is doing what you want it to do.
-<ul>
-<li>Don’t pull console.logs unless fatal something is occurring (handler of exception for page)</li>
-<li>Don’t pull anything with more than 1 inline style</li>
-</ul>
-</li>
-<li>Merge pull request.</li>
-<li>Mark the corresponding issue “In-Testing.”</li>
-<li>Make a note to testers if what needs to be tested is not obvious.</li>
-</ol>
+## I. Merging Pull Requests
+More details coming soon.
 
 ## II. Push to dev
 
