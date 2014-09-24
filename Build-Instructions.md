@@ -89,7 +89,7 @@ $ ./deploy.rb v#.#
 <hr>
 
 #### Dev
-[rsense-dev.cs.uml.edu](rsense-dev.cs.uml.edu)
+[http://rsense-dev.cs.uml.edu/](rsense-dev.cs.uml.edu)
 
 #### Live
-[rsense.cs.uml.edu](rsense.cs.uml.edu) which redirects to [isenseproject.org](isenseproject.org])
+[http://isenseproject.org/](isenseproject.org])
