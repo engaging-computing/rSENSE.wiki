@@ -38,7 +38,7 @@ $ logout
 ## III. Testing
 Everyone in the lab is a tester. The testing evaluation forms are as follows:<br>
 1) [Basic tests](https://docs.google.com/document/d/1CqEivc1gl3Y9er-lw01lz5nky8wNFORurM5BzRpE-oU/edit?usp=sharing) are a standard set of procedures repeated every release<br>
-2) [Specific tests](http://rsense-dev.cs.uml.edu/testing) encompass all new changes made the website since the last release
+2) [Specific tests](http://rsense-dev.cs.uml.edu/testing) encompass all new changes made to the website since the last release
 
 ##IV. Post-testing
 Go through testing results and make judgments on what to do next.
@@ -47,22 +47,36 @@ Go through testing results and make judgments on what to do next.
 - Close all issues that have been marked “In-Testing” and passed testing.
 
 ## V. Push to live
-<ol>
-<li>While still logged into rsense@rsense-dev.cs.uml.edu, run git describe --tags (to view tags)</li>
-<li>git tag v4.1 (to add new tag name)</li>
-<li>git push tag v4.1 (new tag for release)</li>
-<li>git push tags --tags</li>
-<li>logout</li>
-<li>ssh rsense@rsense.cs.uml.edu</li>
-<li>cd rSENSE</li>
-<li>git status</li>
-<li>git checkout <uncommitted files></li>
-<li>Run git pull --tags
-<li>git checkout v.4.0 (last release tag)</li>
-<li>cd ..</li>
-<li>Run ./deploy.rb v4.1 (current release tag)</li>
-<li>Poke fun at live to make sure stuff actually works.</li>
-</ol><br>
+1) Create a new release on GitHub (here)[https://github.com/isenseDev/rSENSE/releases].<br><br>
+2) Click Draft a new release.<br><br>
+3) Enter Tag version, Release title, and a description.<br><br>
+4) Click Publish release when finished.<br><br>
+5) ssh into live.
+```
+ssh rsense@rsense.cs.uml.edu
+```
+6) cd into the rSENSE repo.
+```
+cd rSENSE
+```
+7) <li>git status</li>
+
+8) Check the last release. So if the iSENSE version number before releasing is v5.7, v#.# will be v5.7.
+```
+git checkout v#.# (last release)
+```
+
+9) Go back one directory. (This is where the release script lives.)
+```
+cd ..
+```
+
+10) Release! Use the new release version number you used while creating the release on GitHub.
+```
+./deploy.rb v#.#
+```
+
+11) Poke fun at live to make sure stuff ac
 
 <hr>
 
