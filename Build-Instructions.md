@@ -31,13 +31,31 @@ When merging a pull request...
 </ol>
 
 <b>II. Push to dev</b>
-<ol>
-<li>ssh into dev.<br>$ ssh rsense@rsense-dev.cs.uml.edu</li>
-<li>cd into the rSENSE repo.<br>$ cd rSENSE</li>
-<li>Check for any files that have not yet been committed. Check with Jim or Jeremy on these files.<br>$ git status</li>
-<li>Pull the latest version of master.<br>$ git pull origin master</li>
-<li>Logout of dev.<br>$ logout</li>
-</ol>
+
+1. ssh into dev.
+```
+$ ssh rsense@rsense-dev.cs.uml.edu
+```
+
+2. cd into the rSENSE repo.
+```
+$ cd rSENSE
+```
+
+3. Check for any files that have not yet been committed. Check with Jim or Jeremy on these files.
+```
+$ git status
+```
+
+4. Pull the latest version of master.
+```
+$ git pull origin master=
+```
+
+5. Logout of dev.
+```
+$ logout
+```
 
 <b>III. Mobile people do testing</b><br>
 
