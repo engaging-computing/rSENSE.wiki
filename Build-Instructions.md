@@ -60,7 +60,14 @@ $ ssh rsense@rsense.cs.uml.edu
 ```
 $ cd rSENSE
 ```
-7) git status
+7) Check for any files that have not yet been committed. Check with Jim or Jeremy on these files.
+```
+$ git status
+```
+You may need to check these files out.
+```
+$ git checkout file_name
+```
 
 8) Checkout the last release. v#.# is the version number of the last release.
 ```
