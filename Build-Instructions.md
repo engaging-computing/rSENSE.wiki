@@ -58,20 +58,17 @@ $ logout
 ```
 
 ## III. Testing
-Everyone in the lab is a tester. The basic tests can be found here: https://docs.google.com/document/d/1CqEivc1gl3Y9er-lw01lz5nky8wNFORurM5BzRpE-oU/edit?usp=sharing The specific tests can be found here: http://rsense-dev.cs.uml.edu/testing
+Everyone in the lab is a tester. The testing evaluation forms are as following:<br>
+1) [Basic Tests](https://docs.google.com/document/d/1CqEivc1gl3Y9er-lw01lz5nky8wNFORurM5BzRpE-oU/edit?usp=sharing) are a standard set of procedures<br>
+2) [Specific Tests](http://rsense-dev.cs.uml.edu/testing) encompass all new changes made the website since the last release
 
-<b>IV. Post-testing</b><br>
-<ol>
-<li>Go through testing results and make judgments on what to do next.
-<ul>
-<li>Possibly create new bugs or fix things.</li>
-<li>Note when an issue failed testing.</li>
-<li>Close all pull requests that have been marked “In-Testing,” have been tested, and are correctly implemented.</li>
-</ul>
-</li>
-</ol>
+##IV. Post-testing
+Go through testing results and make judgments on what to do next:
+- Possibly create new bugs or fix things.
+- Note when an issue failed testing. Determine whether this failed issue will hold back the release if it cannot be fixed.
+- Close all issues that have been marked “In-Testing” and passed testing.
 
-<b>V. Push to live</b><br>
+## V. Push to live
 <ol>
 <li>While still logged into rsense@rsense-dev.cs.uml.edu, run git describe --tags (to view tags)</li>
 <li>git tag v4.1 (to add new tag name)</li>
