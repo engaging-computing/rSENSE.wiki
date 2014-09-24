@@ -82,8 +82,7 @@ $ cd ..
 <hr>
 
 <b>Dev</b><br>
-rsense-dev.cs.uml.edu
+[rsense-dev.cs.uml.edu](rsense-dev.cs.uml.edu)
 
 <b>Live</b><br>
-rsense.cs.uml.edu which redirects to
-isenseproject.org
+[rsense.cs.uml.edu](rsense.cs.uml.edu) which redirects to [isenseproject.org](isenseproject.org])
