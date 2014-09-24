@@ -1,4 +1,4 @@
-Last Updated: January 28, 2013
+Last Updated: September 24, 2013
 
 <hr>
 
@@ -32,9 +32,11 @@ When merging a pull request...
 
 <b>II. Push to dev</b>
 <ol>
-<li>ssh rsense@rsense-dev.cs.uml.edu</li>
-<li>cd rSENSE</li>
-<li>git pull origin master</li>
+<li>ssh into dev.<br>$ ssh rsense@rsense-dev.cs.uml.edu</li>
+<li>cd into the rSENSE repo.<br>$ cd rSENSE</li>
+<li>Check for any files that have not yet been committed. Check with Jim or Jeremy on these files.<br>$ git status</li>
+<li>Pull the latest version of master.<br>$ git pull origin master</li>
+<li>Logout of dev.<br>$ logout</li>
 </ol>
 
 <b>III. Mobile people do testing</b><br>
