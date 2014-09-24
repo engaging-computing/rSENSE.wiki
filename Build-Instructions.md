@@ -54,30 +54,30 @@ Go through testing results and make judgments on what to do next.
 4) Click Publish release when finished.<br><br>
 5) ssh into live.
 ```
-ssh rsense@rsense.cs.uml.edu
+$ ssh rsense@rsense.cs.uml.edu
 ```
 6) cd into the rSENSE repo.
 ```
-cd rSENSE
+$ cd rSENSE
 ```
-7) <li>git status</li>
+7) git status
 
-8) Check the last release. So if the iSENSE version number before releasing is v5.7, v#.# will be v5.7.
+8) Checkout the last release. v#.# is the version number of the last release.
 ```
-git checkout v#.# (last release)
+$ git checkout v#.#
 ```
 
 9) Go back one directory. (This is where the release script lives.)
 ```
-cd ..
+$ cd ..
 ```
 
-10) Release! Use the new release version number you used while creating the release on GitHub.
+10) Release! v#.# is the version number of this release.
 ```
 ./deploy.rb v#.#
 ```
 
-11) Poke fun at live to make sure stuff ac
+11) Poke fun at live to make sure stuff works.
 
 <hr>
 
