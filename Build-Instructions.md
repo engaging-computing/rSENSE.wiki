@@ -42,9 +42,10 @@ Everyone in the lab is a tester. The testing evaluation forms are as follows:<br
 
 ##IV. Post-testing
 Go through testing results and make judgments on what to do next.
-- Possibly create new bugs or fix things.
-- Note when an issue failed testing. Determine whether this failed issue will hold back the release if it cannot be fixed. Also, remove the "In-Testing" tag of this issue.
-- Close all issues that have been marked “In-Testing” and passed testing.
+- Possibly create new bugs.
+- Make any necessary fixes.
+- Note when an issue failed testing. Determine whether this failed issue will hold back the release if it cannot be fixed on the spot. Also, remove the "In-Testing" tag from this issue.
+- Close all issues that marked “In-Testing” and passed testing.
 
 ## V. Push to live
 1) Create a new release on GitHub (here)[https://github.com/isenseDev/rSENSE/releases].<br><br>
