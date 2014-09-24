@@ -45,10 +45,10 @@ Go through testing results and make judgments on what to do next.
 - Possibly create new bugs.
 - Make any necessary fixes.
 - Note when an issue failed testing. Determine whether this failed issue will hold back the release if it cannot be fixed on the spot. Also, remove the "In-Testing" tag from this issue.
-- Close all issues that marked “In-Testing” and passed testing.
+- Close all issues marked “In-Testing” and passed testing.
 
 ## V. Push to live
-1) Create a new release on GitHub (here)[https://github.com/isenseDev/rSENSE/releases].<br><br>
+1) Create a new release on GitHub [here](https://github.com/isenseDev/rSENSE/releases).<br><br>
 2) Click Draft a new release.<br><br>
 3) Enter Tag version, Release title, and a description.<br><br>
 4) Click Publish release when finished.<br><br>
