@@ -58,7 +58,7 @@ $ logout
 ```
 
 ## III. Testing
-Everyone in the lab is a tester. The basic tests are in a Google Doc in rSENSE Testing/rSENSE Manual Tests. The specific tests can be form here: http://rsense-dev.cs.uml.edu/testing
+Everyone in the lab is a tester. The basic tests can be found here: https://docs.google.com/document/d/1CqEivc1gl3Y9er-lw01lz5nky8wNFORurM5BzRpE-oU/edit?usp=sharing The specific tests can be found here: http://rsense-dev.cs.uml.edu/testing
 
 <b>IV. Post-testing</b><br>
 <ol>
