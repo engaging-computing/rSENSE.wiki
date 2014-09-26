@@ -22,12 +22,12 @@ $ git status
 ```
 You may need to add/checkout files.
 
-4) Pull the latest version of master.
+4) Go back one directory to the dev release script.
 ```
 $ cd ..
 ```
 
-5)
+5) Pull the latest version of master.
 ```
 $ ./deploy.rb
 ```
