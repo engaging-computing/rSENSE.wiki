@@ -13,14 +13,14 @@ The release manager will merge in the patch, label the corresponding issue ‘In
 
 Generally, patches can be categorized as one of three kinds:
 
-Framework/Backend (rails)
-Visualization (coffee script)
-User Interface (html, erb, and scss)
+Framework/Backend (rails) 
+Visualization (coffee script) 
+User Interface (html, erb, and scss) 
 
 Reviewers by category:
-**Jim**, Jeremy, Anthony
-**Jeremy**, Jake, Jim
-**Kate**, Anthony, Jake
+**Jim**, Jeremy, Anthony 
+**Jeremy**, Jake, Jim 
+**Kate**, Anthony, Jake 
 
 For significant patches, please select the name in bold. Otherwise, feel free to select another person in the listed category. Please **never** review your own patch.
 
