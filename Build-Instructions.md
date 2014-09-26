@@ -2,8 +2,7 @@ Last Updated: September 24, 2013
 
 <hr>
 
-## I. Merging Pull Requests
-### Reviewing Pull Requests
+## I. Reviewing Pull Requests
 
 #### Getting a patch reviewed and landed is a three step process.
 
