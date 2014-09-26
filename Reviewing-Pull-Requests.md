@@ -17,9 +17,9 @@ Visualization (coffee script)
 User Interface (html, erb, and scss)  
   
 Reviewers by category:  
-**Jim**, Jeremy, Anthony  
-**Jeremy**, Jake, Jim  
-**Kate**, Anthony, Jake  
+Framework: **Jim**, Jeremy, Anthony  
+Visualization: **Jeremy**, Jake, Jim  
+User Interface: **Kate**, Anthony, Jake  
 
 For significant patches, please select the name in bold. Otherwise, feel free to select another person in the listed category. Please **never** review your own patch.
 
