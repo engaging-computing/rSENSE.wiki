@@ -11,12 +11,11 @@ The release manager will merge in the patch, label the corresponding issue ‘In
 
 #### Choosing a Reviewer
 
-Generally, patches can be categorized as one of three kinds:
-
+Generally, patches can be categorized as one of three kinds:  
 Framework/Backend (rails)  
 Visualization (coffee script)  
 User Interface (html, erb, and scss)  
-
+  
 Reviewers by category:  
 **Jim**, Jeremy, Anthony  
 **Jeremy**, Jake, Jim  
