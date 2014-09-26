@@ -1,4 +1,4 @@
-#### Getting a patch reviewed and landed is a three step process.
+### Getting a patch reviewed and landed is a three step process.
 
 A pull request should be created (or refreshed) and assigned (on GitHub) to someone with the appropriate knowledge base to review the code *properly.* The reviewer selection process is left to the patch creator’s discretion, but there are guidelines listed below.
 The reviewer should use the GitHub UI to leave any notes or suggestions on the pull request. It is generally recommended that the reviewer checks out the reviewee’s branch to test it manually.  This can be done by adding the reviewee’s repository as a remote and simply checking out the pull request branch (further details below).
