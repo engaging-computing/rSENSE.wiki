@@ -3,17 +3,17 @@ This is the repository for all code relating to the [iSENSE](isenseproject.org) 
 The origin of the name rSENSE is 'Ruby iSENSE.'
 
 ### iSENSE Developer Resources
-##### Reporting a Bug
-If you find a bug with the website, please see our guide on [[Reporting an Issue]].
-
-##### Installing Server
-If you need want to install your own local copy of rSENSE, we have a guide on [[Installing an rSENSE server]].
-
 ##### API Documentation
 You can find the documentation for version 1.0 of our API [here](http://isenseproject.org/api/v1/docs).
 
 ##### Additional Documentation
 Some of the [[Design Notes]] of the project can clarify how and why certain decisions were made.
+
+##### Reporting a Bug
+If you find a bug with the website, please see our guide on [[Reporting an Issue]].
+
+##### Installing Server
+If you need want to install your own local copy of rSENSE, we have a guide on [[Installing an rSENSE server]].
 
 ### About iSENSE
 ##### Meet the Team
