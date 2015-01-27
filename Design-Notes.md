@@ -15,4 +15,4 @@ Ownership of data sets uploaded via username and password are at a per-user basi
 
 ### Logarithmic Y Axis
 
-The logarithmic Y axis setting is, as expected, useful for viewing data that have logarithmic tendencies. It should be noted here, however, that the logarithmic Y axis setting is only applicable to data sets where all data values are above zero. This is because taking the log of a number less that or equal to zero is an undefined operation.
+The logarithmic Y axis setting is, as expected, useful for viewing data that have logarithmic tendencies. It should be noted here, however, that the logarithmic Y axis setting is only applicable to data sets where all data values for the currently selected Y axis(es) are above zero. This is because taking the log of a number less that or equal to zero is an undefined operation.
