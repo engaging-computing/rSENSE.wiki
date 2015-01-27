@@ -2,11 +2,7 @@
 This is the repository for all code relating to the [iSENSE](isenseproject.org) project.
 The origin of the name rSENSE is 'Ruby iSENSE.'
 
-#### About iSENSE
-##### Meet the Team
-You can see profiles for our team and their contact information [here](http://isenseproject.org/contact).
-
-#### iSENSE Developer Resources
+### iSENSE Developer Resources
 ##### Reporting a Bug
 If you find a bug with the website, please see our guide on [[Reporting an Issue]].
 
@@ -18,3 +14,7 @@ You can find the documentation for version 1.0 of our API [here](http://isensepr
 
 ##### Additional Documentation
 Some of the [[Design Notes]] of the project can clarify how and why certain decisions were made.
+
+### About iSENSE
+##### Meet the Team
+You can see profiles for our team and their contact information [here](http://isenseproject.org/contact).
