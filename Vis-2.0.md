@@ -4,6 +4,13 @@ This iSENSE visualization is an integral part of the project - arguably the foun
 
 In this document, I will set forth my own vision for the iSENSE visualization system. It is my hope that I can offer both stylistic and structural guidance for future developers to build upon - ideally reducing the number of quirks and improving the long term stability of the system itself.
 
+The pillars of the updated vis system include:
+- Flexibility
+- Elegance
+- Stability
+- Consistency
+- Sustainability
+
 ## Goals
 #### Making Vis Pretty
 ###### User Interface
