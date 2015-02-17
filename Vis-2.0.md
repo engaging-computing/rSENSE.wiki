@@ -14,13 +14,13 @@ The pillars of the updated vis system include:
 ## Goals
 #### Flexibility
 Vis 2.0 will contain several new and exciting features to enhance the iSENSE experience. It is our goal to provide users with a flexible tool set to suit their needs. As these needs are many and diverse, it is beneficial to approach these a generally as possible. Some of tools that are targeted for Vis 2.0 include the following:
-####### Grouping Overhaul
+###### Grouping Overhaul
 Beyond just updating the user interface for the Grouping tools, groups will now support additional configurations. Some of these include - numbers as grouping fields, enumerated text-fields, and multi-level (sub)grouping.
 
-####### Data Clipping (Dynamic Selection)
+###### Data Clipping (Dynamic Selection)
 The ability to reduce a data set to a selection of point in a visualization, and to carry that selection into another visualization. This will further improve the users ability to visualize the data he/she wants.
 
-####### Single Click Statistical Analysis (Regression Update)
+###### Single Click Statistical Analysis (Regression Update)
 We're aiming to launch an advanced regression tool that will attempt to best fit you data with the click of a button. Along with redoing the regression tools, this should simplify the user experience for statiscal analysis tools.
 
 #### Elegance
