@@ -23,7 +23,7 @@ $ git status
 You may need to checkout files depending on the situation. Always checkout the schema.
 
 ```
-$ git checkout filename
+$ git checkout file_name
 ```
 
 4) Pull the latest version of master.
@@ -50,7 +50,7 @@ Go through testing results and make judgments on what to do next.
 - Close all issues marked “In-Testing” and passed testing.
 
 ## V. Push to live
-1) Create a new release on GitHub [here](https://github.com/isenseDev/rSENSE/releases).<br><br>
+1) Create a new release on GitHub [here](https://github.com/isenseDev/rSENSE/releases). (NOTE: Do not complete this step until you are actually ready to release.)<br><br>
 2) Click Draft a new release.<br><br>
 3) Enter Tag version, Release title, and a description.<br><br>
 4) Click Publish release when finished.<br><br>
@@ -71,7 +71,7 @@ You may need to check these files out.
 $ git checkout file_name
 ```
 
-8) Checkout the last release. v#.# is the version number of the last release.
+8) Checkout the last release. v#.# is the version number of the LAST release.
 ```
 $ git checkout v#.#
 ```
@@ -81,7 +81,7 @@ $ git checkout v#.#
 $ cd ..
 ```
 
-10) Release! v#.# is the version number of this release.
+10) Release! Important: v#.# is the version number of THIS release.
 ```
 $ ./deploy.rb v#.#
 ```
