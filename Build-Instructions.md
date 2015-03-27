@@ -27,7 +27,7 @@ $ git checkout filename
 ```
 
 4) Pull the latest version of master.
-Note: This single command should run bundle install, do any migrations, compile assets, and restart apache. I watch the command run to make sure this is actually the case. If you need to manually run any commands, please see the deploy.rb in the directory directly above rSENSE.
+(NOTE: This single command should run bundle install, do any migrations, compile assets, and restart apache, but I watch the command run to verify this all actually happens. If you need to manually run any commands, please see the deploy.rb file in the directory directly above rSENSE. It contains all the command you could need for this stage.)
 ```
 $ git pull origin master
 ```
