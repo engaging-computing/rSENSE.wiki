@@ -66,7 +66,7 @@ $ cd rSENSE
 ```
 $ git status
 ```
-You may need to check these files out.
+You may need to check these files out. Always checkout the schema.
 ```
 $ git checkout file_name
 ```
