@@ -20,7 +20,11 @@ $ cd rSENSE
 ```
 $ git status
 ```
-You may need to add/checkout files.
+You may need to checkout files.
+
+```
+$ git checkout filename
+```
 
 4) Go back one directory to the dev release script.
 ```
