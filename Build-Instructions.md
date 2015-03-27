@@ -26,7 +26,8 @@ You may need to checkout files depending on the situation. Always checkout the s
 $ git checkout filename
 ```
 
-4) Pull the latest version of master. This should run bundle install, do any migrations, compile assets, and restart apache. I watch the command run to make sure this is actually the case. If you need to manually run any commands, please see the deploy.rb in the directory directly above rSENSE.
+4) Pull the latest version of master.
+Note: This single command should run bundle install, do any migrations, compile assets, and restart apache. I watch the command run to make sure this is actually the case. If you need to manually run any commands, please see the deploy.rb in the directory directly above rSENSE.
 ```
 $ git pull origin master
 ```
