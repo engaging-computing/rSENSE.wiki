@@ -13,6 +13,23 @@ Stylistic guidelines and an overall vision for the vis system are set forth in [
 ##### Reporting a Bug
 If you find a bug with the website, please see our guide on [[Reporting an Issue]].
 
+For convenience, here is the form you can copy/paste:
+```
+**General description:**
+
+**live/dev/localhost:**
+**iSENSE Version:**
+**Logged in (Y or N):**
+**Admin (Y or N):**
+
+**OS:**
+**Browser/Version:**
+
+**Steps to Reproduce:**
+
+**Associated Image(s):**
+```
+
 ##### Installing Server
 If you need want to install your own local copy of rSENSE, we have a guide on [[Installing an rSENSE server]].
 
