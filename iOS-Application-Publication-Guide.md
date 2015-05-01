@@ -69,5 +69,8 @@ Make sure that items such as the copyright year and grants are always up to date
 
 Do **not** put this license on top of any source file not originally by us.
 
-## When in doubt...
+## When in Doubt...
 Use [iOS Motion](https://github.com/isenseDev/iOS/tree/master/Apps/Motion) or [iOS Writer](https://github.com/isenseDev/iOS/tree/master/Apps/Writer) as a basis for your own app.  Perform in-house testing before distributing it for review.
+
+## Current Issues
+iSENSE does not currently use an SSL license.  Therefore, every request in the [iOS API](https://github.com/isenseDev/iOS/blob/master/Libs/iSENSE_API/Source/API.m) is made insecurely via HTTP as opposed to HTTPS.  We must obtain a valid SSL license for `isenseproject.org` and update the API to handle secure connections before we publish our apps.  It is important to note that once an SSL license is obtained, secure API connections will only work on live - not dev.  Therefore, a state must be maintained so that when dev-mode is enabled in our API, we go back to insecure connections.
