@@ -1,4 +1,4 @@
-Last Updated: September 26, 2013
+Last Updated: May 1, 2015
 
 <hr>
 
@@ -16,7 +16,7 @@ $ ssh rsense@rsense-dev.cs.uml.edu
 $ cd rSENSE
 ```
 
-3) Check for any files that have not yet been committed. Check with Jim or Jeremy on these files.
+3) Check for any files that have not yet been committed. Check with Jim or Jeremy on these files. Also verify you are on the master branch.
 ```
 $ git status
 ```
@@ -62,7 +62,7 @@ $ ssh rsense@rsense.cs.uml.edu
 ```
 $ cd rSENSE
 ```
-7) Check for any files that have not yet been committed. Check with Jim or Jeremy on these files.
+7) Check for any files that have not yet been committed. Check with Jim or Jeremy on these files. Also verify you are on the master branch.
 ```
 $ git status
 ```
