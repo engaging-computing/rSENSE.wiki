@@ -70,4 +70,4 @@ Make sure that items such as the copyright year and grants are always up to date
 Do **not** put this license on top of any source file not originally by us.
 
 ## When in doubt...
-Use [iOS Motion](https://github.com/isenseDev/iOS/tree/master/Apps/Motion) or [iOS Writer](https://github.com/isenseDev/iOS/tree/master/Apps/Writer) as a basis for your own app.
+Use [iOS Motion](https://github.com/isenseDev/iOS/tree/master/Apps/Motion) or [iOS Writer](https://github.com/isenseDev/iOS/tree/master/Apps/Writer) as a basis for your own app.  Perform in-house testing before distributing it for review.
