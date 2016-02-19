@@ -73,6 +73,7 @@ $ git checkout file_name
 
 8) Checkout the last release. v#.# is the version number of the LAST release.
 ```
+$ git fetch origin
 $ git checkout v#.#
 ```
 
