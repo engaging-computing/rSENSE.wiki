@@ -31,8 +31,11 @@ $ git checkout file_name
 ```
 $ git pull origin master
 ```
-
-5) Logout of dev.
+5) Run deploy script
+```
+$ ./deploy.rb
+```
+6) Logout of dev.
 ```
 $ logout
 ```
