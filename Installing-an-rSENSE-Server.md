@@ -1,4 +1,4 @@
-# Installing an rSENSE Server on Ubuntu
+# Installing an rSENSE Server (Ubuntu)
 1) Install Ruby.
 ```
 sudo apt-get install ruby
