@@ -15,13 +15,8 @@ Generally, patches can be categorized as one of three kinds:
 Framework/Backend (rails)  
 Visualization (coffee script)  
 User Interface (html, erb, and scss)  
-  
-Reviewers by category:  
-Framework: **Jim**, Jeremy, Anthony  
-Visualization: **Jeremy**, Jake, Jim  
-User Interface: **Kate**, Anthony, Jake  
 
-For significant patches, please select the name in bold. Otherwise, feel free to select another person in the listed category. Please **never** review your own patch.
+Please **never** review your own patch.
 
 #### Checking Out a Reviewee’s patch
 
