@@ -1,5 +1,5 @@
 Last Updated: June 29, 2017
-
+This process requires the [AWS EB CLI](http://docs.aws.amazon.com/elasticbeanstalk/latest/dg/eb-cli3-install.html).
 <hr>
 
 ## I. Review Pull Requests
