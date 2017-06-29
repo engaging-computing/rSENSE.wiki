@@ -1,5 +1,5 @@
 ## About rSENSE
-This is the repository for all code relating to the [iSENSE](isenseproject.org) project.
+This is the repository for all code relating to the [iSENSE](https://isenseproject.org) project.
 The origin of the name rSENSE is 'Ruby iSENSE.'
 
 ### iSENSE Developer Resources
