@@ -1,101 +1,87 @@
-Last Updated: May 1, 2015
+Last Updated: June 29, 2017
 
 <hr>
 
-## I. Reviewing Pull Requests
+## I. Review Pull Requests
 Please see the [Wiki page](https://github.com/isenseDev/rSENSE/wiki/Reviewing-Pull-Requests) for reviewing pull requests for more details.
 
-## II. Push to dev
-1) ssh into dev.
-```
-$ ssh rsense@rsense-dev.cs.uml.edu
-```
-
-2) cd into the rSENSE repo.
+## II. Push to Dev
+1) Navigate to local repo.
 ```
 $ cd rSENSE
 ```
 
-3) Check for any files that have not yet been committed. Check with Jim or Jeremy on these files. Also verify you are on the master branch.
+2) Pull the latest version of master.
 ```
-$ git status
-```
-You may need to checkout files depending on the situation. Always checkout the schema.
-
-```
-$ git checkout file_name
+$ git pull upstream master
 ```
 
-4) Pull the latest version of master.
-(NOTE: This single command should run bundle install, do any migrations, compile assets, and restart apache, but I watch the command run to verify this all actually happens. If you need to manually run any commands, please see the deploy.rb file in the directory directly above rSENSE. It contains all the commands you need for this stage.)
+3) Switch to the dev environment.
 ```
-$ git pull origin master
+$ eb use rsense-beanstalk-dev-env
 ```
-5) Run deploy script
+4) Deploy.
 ```
-$ ./deploy.rb
+$ eb deploy
 ```
-6) Logout of dev.
+
+5) If you need to run special commands, ssh into the machine.
 ```
+$ eb ssh
+...
 $ logout
 ```
 
 ## III. Testing
 Everyone in the lab is a tester. The testing evaluation forms are as follows:<br>
-1) [Basic tests](https://docs.google.com/document/d/1CqEivc1gl3Y9er-lw01lz5nky8wNFORurM5BzRpE-oU/edit?usp=sharing) are a standard set of procedures repeated every release<br>
-2) [Specific tests](http://rsense-dev.cs.uml.edu/testing) encompass all new changes made to the website since the last release
+1) [Basic tests](https://drive.google.com/open?id=1VE-mvK0zGWbIDM0rsABFp21OC_Oqs_i2XLMmz36M_Ec) are a standard set of procedures repeated every release.<br>
+2) [Specific tests](https://dev.isenseproject.org/testing) encompass all new changes made to the website since the last release.
 
-##IV. Post-testing
+## IV. Post-testing
 Go through testing results and make judgments on what to do next.
 - Possibly create new bugs.
 - Make any necessary fixes.
 - Note when an issue failed testing. Determine whether this failed issue will hold back the release if it cannot be fixed on the spot. Also, remove the "In-Testing" tag from this issue.
 - Close all issues marked “In-Testing” and passed testing.
 
-## V. Push to live
-1) Create a new release on GitHub [here](https://github.com/isenseDev/rSENSE/releases). (NOTE: Do not complete this step until you are actually ready to release.)<br><br>
+## V. Push to Live
+1) Create a new release on GitHub [here](https://github.com/isenseDev/rSENSE/releases) (NOTE: Do not complete this step until you are actually ready to release).<br><br>
 2) Click Draft a new release.<br><br>
-3) Enter Tag version, Release title, and a description.<br><br>
-4) Click Publish release when finished.<br><br>
-5) ssh into live.
+3) Enter Tag version, Release title, and a description.<br> As an example,
 ```
-$ ssh rsense@rsense.cs.uml.edu
-```
-6) cd into the rSENSE repo.
-```
-$ cd rSENSE
-```
-7) Check for any files that have not yet been committed. Check with Jim or Jeremy on these files. Also verify you are on the master branch.
-```
-$ git status
-```
-You may need to check these files out. Always checkout the schema.
-```
-$ git checkout file_name
-```
+***This release provides the following new features:***
+- Compass for maps
+- Automatic suggestions for grouping your data in bar graphs
+- Download charts as PNG images, PDF documents, in addition to SVG
+- Updated [Meet the Team](https://isenseproject.org/contact) Page
+- Official iSENSE emails now have a more official-looking design
 
-8) Checkout the last release. v#.# is the version number of the LAST release.
+***The following bugs were fixed:***
+- The Visualizations page no longer opens in a new tab
+- Minor design changes
 ```
-$ git fetch origin
-$ git checkout v#.#
+4) Click Publish Release when finished.<br><br>
+5) Switch to the production environment.
 ```
-
-9) Go back one directory. (This is where the release script lives.)
+$ eb use rsense-beanstalk-env
 ```
-$ cd ..
+6) Deploy.
 ```
-
-10) Release! Important: v#.# is the version number of THIS release.
+$ eb deploy
 ```
-$ ./deploy.rb v#.#
+7) If you need to run special commands, ssh into the machine.
 ```
-
-11) Poke fun at live to make sure stuff works.
+$ eb ssh
+...
+$ logout
+```
+8) Poke fun at live to make sure stuff works.
+9) Create a [news entry](https://isenseproject.org/news) containing the release description.
 
 <hr>
 
 #### Dev
-[rsense-dev.cs.uml.edu](http://rsense-dev.cs.uml.edu/)
+[dev.isenseproject.org](https://dev.isenseproject.org/)
 
 #### Live
-[isenseproject.org](http://isenseproject.org/)
+[isenseproject.org](https://isenseproject.org/)
