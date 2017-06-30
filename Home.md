@@ -31,7 +31,7 @@ For convenience, here is the form you can copy/paste:
 ```
 
 ##### Installing Server
-If you need want to install your own local copy of rSENSE, we have a guide on [[Installing an rSENSE server]].
+If you need or want to install your own local copy of rSENSE, we have a guide on [[Installing an rSENSE server]].
 
 ### About iSENSE
 iSENSE is a web system for sharing and visualizing scientific data. It is intended to be a resource for middle school and high school science, math, and engineering instruction.
