@@ -35,6 +35,7 @@ You want to keep your `master` up-to-date with [isenseDev/rSENSE](https://github
 4) If your current branch is not `master`, switch to `master` and merge there too, since this is always your starting point for new bugs.
 
 ` git checkout master	 `
+
 ` git merge upstream/master	`
 
 5) Complete the sync-up by saving your merged `master` to GitHub.
