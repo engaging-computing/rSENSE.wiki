@@ -1,5 +1,3 @@
-# rSENSE Developer Reference Guide
-
 ## Welcome to the Team!
 Whether you're new or old, this page contains reference materials helpful for developing rSENSE.  Follow the steps if this is your first time!
 
