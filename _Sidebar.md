@@ -7,9 +7,9 @@
 - [Other](https://github.com/isenseDev/rSENSE/wiki/Design-Notes)
 ### For the Dev Team
 - [New Developer Reference](https://github.com/isenseDev/rSENSE/wiki/New-Developer-Reference-Page)
+- [Setting up a Dev Environment](https://github.com/isenseDev/rSENSE/wiki/Installing-an-rSENSE-Server)
 - [Git Reference](https://github.com/isenseDev/rSENSE/wiki/Git-Reference)
 - [Web Technology Reference](https://github.com/isenseDev/rSENSE/wiki/Web-Technology-Reference)
-- [Setting up a Dev Environment](https://github.com/isenseDev/rSENSE/wiki/Installing-an-rSENSE-Server)
 - [Reviewing Pull Requests](https://github.com/isenseDev/rSENSE/wiki/Reviewing-Pull-Requests)
 - [Deploying](https://github.com/isenseDev/rSENSE/wiki/Deploy-Instructions)
 ### Archive
