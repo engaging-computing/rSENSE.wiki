@@ -84,4 +84,5 @@ The class for the annotations is `.highcharts-block-annotation` for block annota
 
 #### IV. More Information
 Feature added in Summer 2017. ([Associated Pull Request](https://github.com/isenseDev/rSENSE/pull/2672))
+
 Author was [Doug](https://github.com/doug-salvati). Feel free to contact if anything was unclear, missing, or needs fixing.
