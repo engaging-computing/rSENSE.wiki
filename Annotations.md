@@ -83,5 +83,5 @@ Whenever an annotation is added, the chart is redrawn.  Whenever the chart is re
 The class for the annotations is `.highcharts-block-annotation` for block annotations and `.highcharts-annotation` for callouts.  Due to `<g>` elements used for rendering by Highcharts, using CSS to modify these classes is not always reliable.
 
 #### IV. More Information
-Feature added in Summer 2017.
+Feature added in Summer 2017. ([Associated Pull Request](https://github.com/isenseDev/rSENSE/pull/2672))
 Author was [Doug](https://github.com/doug-salvati). Feel free to contact if anything was unclear, missing, or needs fixing.
