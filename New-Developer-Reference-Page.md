@@ -12,3 +12,6 @@ Have a look at our Git workflow [here](https://github.com/isenseDev/rSENSE/wiki/
 
 ## Web Technologies
 Get an overview of the languages and technologies we use [here](https://github.com/isenseDev/rSENSE/wiki/Web-Technology-Reference).
+
+## Deploying
+If you are a release manager, make sure you know about [reviewing pull requests](https://github.com/isenseDev/rSENSE/wiki/Reviewing-Pull-Requests) and [deploying a release](https://github.com/isenseDev/rSENSE/wiki/Deploy-Instructions).
