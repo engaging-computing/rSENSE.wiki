@@ -15,3 +15,5 @@ Get an overview of the languages and technologies we use [here](https://github.c
 
 ## Deploying
 If you are a release manager, make sure you know about [reviewing pull requests](https://github.com/isenseDev/rSENSE/wiki/Reviewing-Pull-Requests) and [deploying a release](https://github.com/isenseDev/rSENSE/wiki/Deploy-Instructions).
+
+If you are a developer, make sure you know about [testing](https://github.com/isenseDev/rSENSE/wiki/Deploy-Instructions#iii-testing) on a release day.
