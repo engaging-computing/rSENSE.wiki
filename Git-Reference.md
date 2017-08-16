@@ -67,5 +67,7 @@ When you finish a key part of your bug, or when you are done for the day, you'll
 
 Once you have pushed, use the GitHub user interface to create a pull request on `upstream/master`.  Make sure to include something like "For #1234" in the description to reference the issue.  From here your pull request will be [reviewed](https://github.com/isenseDev/rSENSE/wiki/Reviewing-Pull-Requests) and eventually [deployed](https://github.com/isenseDev/rSENSE/wiki/Deploy-Instructions)!
 
+Once your pull request is merged and tagged as "In Testing", it is expected that you provide instructions on the corresponding issue so that people know what to test (e.g. "Testers: Click on the new button and make sure it does what it says.").
+
 ### When Things go Wrong
 Ask someone!
