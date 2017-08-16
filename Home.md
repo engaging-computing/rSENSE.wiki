@@ -1,5 +1,5 @@
 ## About rSENSE
-This is the repository for all code relating to the [iSENSE](https://isenseproject.org) project.
+This is the repository for all code relating to the [iSENSE](https://isenseproject.org) project website and API.
 The origin of the name rSENSE is 'Ruby iSENSE.'
 
 ### iSENSE Developer Resources
@@ -7,8 +7,7 @@ The origin of the name rSENSE is 'Ruby iSENSE.'
 You can find the documentation for version 1.0 of our API [here](http://isenseproject.org/api/v1/docs).
 
 ##### Additional Documentation
-Some of the [[Design Notes]] of the project can clarify how and why certain decisions were made.  
-Stylistic guidelines and an overall vision for the vis system are set forth in [[Vis 2.0]].
+Some of the [[Design Notes]] of the project can clarify how and why certain decisions were made. See the sidebar for details.
 
 ##### Reporting a Bug
 If you find a bug with the website, please see our guide on [[Reporting an Issue]].
