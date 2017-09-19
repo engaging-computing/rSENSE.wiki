@@ -11,6 +11,7 @@
 
 - [New Developer Reference](https://github.com/isenseDev/rSENSE/wiki/New-Developer-Reference-Page)
 - [Setting up a Dev Environment](https://github.com/isenseDev/rSENSE/wiki/Installing-an-rSENSE-Server)
+- [The Scrum Board](https://github.com/isenseDev/rSENSE/wiki/The-Scrum-Board)
 - [Git Reference](https://github.com/isenseDev/rSENSE/wiki/Git-Reference)
 - [Web Technology Reference](https://github.com/isenseDev/rSENSE/wiki/Web-Technology-Reference)
 - [Reviewing Pull Requests](https://github.com/isenseDev/rSENSE/wiki/Reviewing-Pull-Requests)
