@@ -1,1 +1,1 @@
-Coming soon!
+What about the droid attack on the Wookiees?
