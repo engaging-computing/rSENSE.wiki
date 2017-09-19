@@ -7,8 +7,9 @@ You are encouraged to check out the [tutorials](http://isenseproject.org/tutoria
 ## Dev Environment
 You need to set your computer up to develop.  Learn how to do that [here](https://github.com/isenseDev/rSENSE/wiki/Installing-an-rSENSE-Server).
 
-## Git
-Have a look at our Git workflow [here](https://github.com/isenseDev/rSENSE/wiki/Git-Reference).
+## Git / Project Management
+We have a scrum board in the room to visualize our projects.  Read about how scrum works [here](https://github.com/isenseDev/rSENSE/wiki/The-Scrum-Board)
+We use Github to manage the code for these issues. Have a look at our Git workflow [here](https://github.com/isenseDev/rSENSE/wiki/Git-Reference).
 
 ## Web Technologies
 Get an overview of the languages and technologies we use [here](https://github.com/isenseDev/rSENSE/wiki/Web-Technology-Reference).
