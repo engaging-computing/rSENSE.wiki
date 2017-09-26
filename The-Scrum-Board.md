@@ -61,7 +61,7 @@ The code review process is further outline at the below link. Follow all guideli
 
 
 # Done
-Congratulations! Once your code passes code review, you are done! Move your issue into the “Done” category.  At the next standup, take a few minutes to demo your changes to the team, making sure to get everyone’s, especially Fred’s (if it’s a major change), approval.
+Congratulations! Once your code passes code review, you are done! Move your issue into the “Done” category.  At the next standup, take a few minutes to **demo your changes to the team**, making sure to get everyone’s, especially Fred’s (if it’s a major change), approval.
 
 The team releases every two weeks, and the issue should remain in this category until the fix is live.  After releasing, all the issues in the done category can be removed from the board.
 
@@ -71,19 +71,19 @@ The team releases every two weeks, and the issue should remain in this category 
 # Standup
 Standups are very quick meetings which are timeboxed to about 15 minutes.  In each standup, every team member answers these three simple questions:
 
-What did you accomplish since the last meeting?
-What are you working on until the next meeting?
-What is getting in your way or keeping you from doing your job?
+1. What did you accomplish since the last meeting?
+2. What are you working on until the next meeting?
+3. What is getting in your way or keeping you from doing your job?
 
-This tells the team exactly what is getting done and what needs improvement. Listing any problems or issues you may have is crucial, so that your team will know to help you out. Small problems should always be addressed so that they don’t turn into big problems.
+This tells the team exactly **what is getting done and what needs improvement**. Listing any problems or issues you may have is crucial, so that your team will know to help you out. Small problems should always be addressed so that they don’t turn into big problems.
 
-Question one should be answered very quickly.  The bulk of the time each person spends talking should be regarding current tasks and blocks they are facing.
+**Question one should be answered very quickly.  The bulk of the time each person spends talking should be regarding current tasks and blocks they are facing.**
 
 
 # Post Standup
 After standup, take the time to:
 
-Do grooming on any issues that need triage
-Have team members demo finished work
+1. Do grooming on any issues that need triage
+2. Have team members demo finished work
 
 This section is informal.  It has been separated from standup to make standup shorter, so that if people need to leave early, they can.  All team members should be present for grooming.  It would be nice if all team members were present for demos, but Fred is the main person that you should be demoing to, so he is the only person “required” to attend.
