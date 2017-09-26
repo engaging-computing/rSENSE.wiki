@@ -1,4 +1,4 @@
-#Triage
+# Triage
 **Triage** - (medical) the assignment of degrees of urgency to wounds or illnesses to decide the order of treatment of a large number of patients or casualties.
 
 When a bug or feature is first introduced, it goes into the triage category.  Before it can be moved into the “Ready for Development” category, it must go through a few steps to ensure that the issue exists and is clearly defined.  Moving a bug from “Triage” into “Ready for Development” is something that should be done as a team before a particular person puts their name on it.
@@ -25,7 +25,7 @@ When a bug or feature is first introduced, it goes into the triage category.  Be
 Once the issue is well defined, it is said to be “groomed”.  The process detailed above where the whole team discusses and defines the issue is known as grooming.  Perhaps we can set up a separate meeting for this, or do this after standup.  Separating this process from standup can make the actual standups faster.
 
 
-#Ready for Development
+# Ready for Development
 Once an issue is ready for development, any member of the team should know enough about the problem to start working on it (having the skills to do so is a separate matter).  
 
 Once someone decides that they would like to work on an issue, they should set up a meeting with a more senior team member to discuss how to solve the problem.  You can discuss possible solutions, write things out on a whiteboard, develop flow charts, list out useful resources or functions, etc.  This meeting is a design meeting.  After the design meeting, the actual work involved in fixing the bug or adding the feature should be all planned out.  The design meeting can have as many/few people in it as the person working on the bug wants.  
@@ -35,7 +35,7 @@ After the design meeting happens, you may put your initials on the bottom left c
 
 
 
-#In Progress
+# In Progress
 As long as you are working on resolving the issue, the issue stays in the “In Progress” column.  Once you pull something into this column, you are responsible for finishing it as quickly and effectively as you can.  Some rules to live by once you have a piece of work in this column:
 
 Move this issue out of this column as quickly as you can
@@ -58,11 +58,11 @@ Well documented
 Once you feel comfortable that your work meets the definition of done, make sure all your changes are pushed up onto your branch in Github, and then put your issue into the “Code Review” column.
 
 
-#Code Review
+# Code Review
 The code review process is further outline at the below link. Follow all guidelines appropriately. https://github.com/isenseDev/rSENSE/wiki/Reviewing-Pull-Requests
 
 
-#Done
+# Done
 Congratulations! Once your code passes code review, you are done! Move your issue into the “Done” category.  At the next standup, take a few minutes to demo your changes to the team, making sure to get everyone’s, especially Fred’s (if it’s a major change), approval.
 
 The team releases every two weeks, and the issue should remain in this category until the fix is live.  After releasing, all the issues in the done category can be removed from the board.
@@ -70,7 +70,7 @@ The team releases every two weeks, and the issue should remain in this category 
 
 
 
-#Standup
+# Standup
 Standups are very quick meetings which are timeboxed to about 15 minutes.  In each standup, every team member answers these three simple questions:
 
 What did you accomplish since the last meeting?
@@ -82,7 +82,7 @@ This tells the team exactly what is getting done and what needs improvement. Lis
 Question one should be answered very quickly.  The bulk of the time each person spends talking should be regarding current tasks and blocks they are facing.
 
 
-#Post Standup
+# Post Standup
 After standup, take the time to:
 
 Do grooming on any issues that need triage
