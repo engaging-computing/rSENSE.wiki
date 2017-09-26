@@ -5,13 +5,13 @@ When a bug or feature is first introduced, it goes into the triage category.  Be
 
 Bugs
 1. Reliably reproduce it
-2. Update the bug description on Github if needed
-    If the bug isn’t a problem, and it can be removed from the board immediately
-    Else, make sure the bug is well defined
-3. Bring up the bug at the next stand-up
-    Summary of the investigation so that everyone is aware
-    Answer all questions
-    If needed, the group can reassign it to a different category on the board
+2. Update the bug description on Github if needed  
+    If the bug isn’t a problem, and it can be removed from the board immediately  
+    Else, make sure the bug is well defined  
+3. Bring up the bug at the next stand-up  
+    Summary of the investigation so that everyone is aware  
+    Answer all questions  
+    If needed, the group can reassign it to a different category on the board  
 
 -Features
 1 Make sure the feature is well defined
