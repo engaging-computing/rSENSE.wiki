@@ -13,14 +13,14 @@ Bugs
     Answer all questions  
     If needed, the group can reassign it to a different category on the board  
 
--Features
-1 Make sure the feature is well defined
-2 Update the bug description on Github if needed
-3 Bring up the bug at the next stand-up
--Summary of the feature so that everyone is aware
--Determine if feature is necessary and valuable
--Answer all questions
--If needed, the group can reassign it to a different category on the board
+Features
+1. Make sure the feature is well defined
+2. Update the bug description on Github if needed
+3. Bring up the bug at the next stand-up  
+    Summary of the feature so that everyone is aware  
+    Determine if feature is necessary and valuable  
+    Answer all questions  
+    If needed, the group can reassign it to a different category on the board  
 
 Once the issue is well defined, it is said to be “groomed”.  The process detailed above where the whole team discusses and defines the issue is known as grooming.  Perhaps we can set up a separate meeting for this, or do this after standup.  Separating this process from standup can make the actual standups faster.
 
