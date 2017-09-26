@@ -22,38 +22,36 @@ Features
     Answer all questions  
     If needed, the group can reassign it to a different category on the board  
 
-Once the issue is well defined, it is said to be “groomed”.  The process detailed above where the whole team discusses and defines the issue is known as grooming.  Perhaps we can set up a separate meeting for this, or do this after standup.  Separating this process from standup can make the actual standups faster.
+Once the issue is well defined, it is said to be “groomed”.  The process detailed above where the whole team discusses and defines the issue is known as **grooming**.  Perhaps we can set up a separate meeting for this, or do this after standup.  Separating this process from standup can make the actual standups faster.
 
 
 # Ready for Development
-Once an issue is ready for development, any member of the team should know enough about the problem to start working on it (having the skills to do so is a separate matter).  
+Once an issue is ready for development, **any member of the team should know enough about the problem to start working on it** (having the skills to do so is a separate matter).  
 
-Once someone decides that they would like to work on an issue, they should set up a meeting with a more senior team member to discuss how to solve the problem.  You can discuss possible solutions, write things out on a whiteboard, develop flow charts, list out useful resources or functions, etc.  This meeting is a design meeting.  After the design meeting, the actual work involved in fixing the bug or adding the feature should be all planned out.  The design meeting can have as many/few people in it as the person working on the bug wants.  
+Once someone decides that they would like to work on an issue, they should set up a meeting with a more senior team member to discuss how to solve the problem.  You can discuss possible solutions, write things out on a whiteboard, develop flow charts, list out useful resources or functions, etc.  This meeting is a **design meeting**.  After the design meeting, the actual work involved in fixing the bug or adding the feature should be all planned out.  The design meeting can have as many/few people in it as the person working on the bug wants.  
 
 After the design meeting happens, you may put your initials on the bottom left corner of the issue on the scrum board, and move it from “Ready for Development” into “In Progress”.
 
 
-
-
 # In Progress
 As long as you are working on resolving the issue, the issue stays in the “In Progress” column.  Once you pull something into this column, you are responsible for finishing it as quickly and effectively as you can.  Some rules to live by once you have a piece of work in this column:
 
-Move this issue out of this column as quickly as you can
-Do not pull in other work while you still have existing work in progress unless
-A high priority issue comes up that is more important
-You are blocked and have nothing else to do
+- Move this issue out of this column **as quickly as you can**
+- **Do not pull in other work** while you still have existing work in progress unless  
+    A high priority issue comes up that is more important  
+    You are blocked and have nothing else to do  
 
-You should have at most three items with your name on it in the “In Progress” column, otherwise you are spread too thin, and are hogging work that somebody else could be doing.  If you keep pulling in issues because you are blocked and have more than three, you aren’t being aggressive enough asking the rest of the team for help getting unblocked.
+You should have **at most three items** with your name on it in the “In Progress” column, otherwise you are spread too thin, and are hogging work that somebody else could be doing.  If you keep pulling in issues because you are blocked and have more than three, **you aren’t being aggressive enough asking the rest of the team for help getting unblocked**.
 
-If you are blocked, this means there is some obstacle, usually a lack of knowledge, impeding your progress on an issue.  If you are blocked on something, mention it at standup, or seek help from another team member as soon as you can. To signal that you are blocked on an issue on the scrum board, rotate the sticky note with the issue on it so that it looks like a diamond rather than a square.  If you see on the scrum board that someone is blocked on an issue, make an effort to ask after the problem and try and help resolve it. Once you are unblocked, you can move the sticky back to its original position.
+If you are **blocked**, this means there is some obstacle, usually a lack of knowledge, impeding your progress on an issue.  If you are blocked on something, mention it at standup, or seek help from another team member as soon as you can. To **signal that you are blocked on an issue on the scrum board, rotate the sticky note with the issue on it so that it looks like a diamond rather than a square.  **If you see on the scrum board that someone is blocked on an issue, make an effort to ask after the problem and try and help resolve it.** Once you are unblocked, you can move the sticky back to its original position.
 
-You finished working on your issue and everything seems to be working. Great! But before moving it into code review, you need to make sure that your work meets the definition of done.  The definition of done is a checklist of items that must all be completed for an item of work to be officially considered “done”.  Our definition of done includes the following items:
+You finished working on your issue and everything seems to be working. Great! But before moving it into code review, you need to make sure that your work meets the **definition of done**.  The definition of done is a checklist of items that must all be completed for an item of work to be officially considered “done”.  Our definition of done includes the following items:
 
-Code complete
-Any new unit/integration/functional tests are written
-All unit/integration/functional tests pass
-Issue solves the actual problem 
-Well documented
+- Code complete
+- Any new unit/integration/functional tests are written
+- All unit/integration/functional tests pass
+- Issue solves the actual problem 
+- Well documented
 
 Once you feel comfortable that your work meets the definition of done, make sure all your changes are pushed up onto your branch in Github, and then put your issue into the “Code Review” column.
 
