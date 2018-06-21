@@ -70,6 +70,8 @@ rails server (shorthand: “rails s”)
 ```
 13) ***Optionally*** (recommended for developers): copy the images and the database from the dev or production server for testing.  Images are found in ` rSENSE/public/media` and the database in `rSENSE/db/data.yml`.  Run a `rake db:load` to finish.
 
+14) Visit your new development environment by opening a web browser and going to `localhost:3000`. Create a new user by following the directions on the screen. To complete your registration, return to the terminal window in which you started the server. Your verification email will have printed there. Use the link within that email to verify your account to allow access for more than 24 hours.
+
 # Deprecated Instructions:
 Make sure your version of imagemagick is 6.7.7-10. Run “convert --version” to check.
 If it isn’t you’ll have to [install it from the source](http://www.imagemagick.org/download/releases/ImageMagick-6.7.7-10.tar.xz).
