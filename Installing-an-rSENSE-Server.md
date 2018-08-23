@@ -8,7 +8,7 @@ Make sure that in your terminal Profile Preferences, under “Command”, you ha
 ```
 curl -sSL https://rvm.io/mpapis.asc | gpg2 --import -
 curl -sSL https://get.rvm.io | bash -s stable
-rvm install ‘2.1.0’
+rvm install '2.1.0'
 rvm use 2.1.0
 ```
 
