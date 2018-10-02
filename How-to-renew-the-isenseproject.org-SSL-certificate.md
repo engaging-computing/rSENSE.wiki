@@ -3,8 +3,6 @@
 
 *A list of directives authored by Joel Savitz*
 
-This is a draft of content that will be posted on the isenseDev/rSENSE repo wiki
-
 Prerequisites:
 
 * The ability to login to the iSENSE AWS console and ssh into the iSENSE ec2-instance
