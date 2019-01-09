@@ -1,6 +1,6 @@
 # Accessing Rails Database Console  
 Install EB CLI  
-Choose EB environment
+Choose EB environment  
 `eb ssh`  
 `bundle exec rails c`  
 
