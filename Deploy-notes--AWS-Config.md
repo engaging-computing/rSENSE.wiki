@@ -13,7 +13,7 @@ Once you have these utilities, navigate to where you have iSense clones and type
 *Note:* **Before doing anything with the rsense-beanstalk-env, please test on dev first**
 
 ## Overview
-iSENSE has two environments, `rsense-beanstalk-env` and `rsense-beanstalk-dev-env` (Currently Rsense-env, we should rename it ASAP). Please do all staging and deploying on the dev environment first.
+iSENSE has two environments, `rsense-beanstalk-env` and `Rsense-ev` (The latter is the dev environment, and has a pending namechange). Please do all staging and deploying on the dev environment first.
 
 Our environment utilizes a standard elastic beanstalk/ruby config. In order to get it to work, you have to make sure that the ec2 instance is part of the rds security group, and that the correct S3 bucket is utilized.
 
