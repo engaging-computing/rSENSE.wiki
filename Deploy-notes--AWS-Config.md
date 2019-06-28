@@ -18,6 +18,6 @@ iSENSE has two environments, `rsense-beanstalk-env` and `rsense-beanstalk-dev-en
 Our environment utilizes a standard elastic beanstalk/ruby config. In order to get it to work, you have to make sure that the ec2 instance is part of the rds security group, and that the correct S3 bucket is utilized.
 
 ### S3 bucket notes
-We do not mount our S3 instances directly  in order to save cost. Instead, we manually utilize `aws s3 sync` to copy media objects from our s3 bucket into `/media/volume1` of our ec2 instances at startup. In order to make sure uploaded media objects eventually make their way into our S3 buckets, we have a cron job that runs every hour (at *:00) that executes `# ~/bkpimgs.sh` as root. **If you intend to shutdown any ec2 instances, as you must run this script first** or else we may loose media objects.
+We do not mount our S3 instances directly  in order to save cost. Instead, we manually utilize `aws s3 sync` to copy media objects from our s3 bucket into `/media/volume1` of our ec2 instances at startup. In order to make sure uploaded media objects eventually make their way into our S3 buckets, we have a cron job that runs every hour (at *:00) that executes `# ~/bkpimgs.sh` as root. **If you intend to shutdown any ec2 instances, as you must run this script first** or else we may lose media objects.
 
 Because of our unorthodox S3 bucket setup, we may run out of space at some point. 
