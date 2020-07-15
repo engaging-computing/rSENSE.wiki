@@ -16,7 +16,7 @@ rvm use 2.1.0
 ```
 sudo apt-get install qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x 
 ```
-4) Install LibreOffice
+4) Install LibreOffice.
 ```
 sudo apt-get install libreoffice libreoffice-calc unoconv
 ```
