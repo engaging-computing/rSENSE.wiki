@@ -16,29 +16,32 @@ rvm use 2.1.0
 ```
 sudo apt-get install qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x 
 ```
-
-4) Install Postgres.
+4) Install LibreOffice
+```
+sudo apt-get install libreoffice libreoffice-calc unoconv
+```
+5) Install Postgres.
 ```
 sudo apt-get install postgresql
 sudo apt-get install libpq-dev
 ```
 
-5) Install Sqlite.
+6) Install Sqlite.
 ```
 sudo apt-get install sqlite3 libsqlite3-dev
 ```
 
-6) Install Rails.
+7) Install Rails.
 ```
 sudo apt-get install rails
 ```
 
-7) Install Git.
+8) Install Git.
 ```
 sudo apt install git
 ```
 
-8) Clone your repo.<br>
+9) Clone your repo.<br>
 Make sure that you’re in the parent directory where you want to place the rSENSE folder.<br>
 Fork the rSENSE repo.
 ```
@@ -47,30 +50,30 @@ cd rSENSE
 git remote add upstream https://github.com/isenseDev/rSENSE.git
 ```
 
-9) Reinstall Bundler so it uses the new Ruby version.
+10) Reinstall Bundler so it uses the new Ruby version.
 ```
 gem uninstall bundler
 gem install bundler
 bundle install
 ```
 
-10)
+11)
 ```
 rake db:migrate
 rake db:migrate RAILS_ENV=test
 ```
 
-11) Get your reCAPTCHA key (talk to someone in charge).<br>
+12) Get your reCAPTCHA key (talk to someone in charge).<br>
 Put the recaptcha key in your home directory in a file called “.recaptcha_key”.
 
-12) Start the server!
+13) Start the server!
 You can access the page from `localhost:3000` by default.
 ```
 rails server (shorthand: “rails s”)
 ```
-13) ***Optionally*** (recommended for developers): copy the images and the database from the dev or production server for testing.  Images are found in ` rSENSE/public/media` and the database in `rSENSE/db/data.yml`.  Run a `rake db:load` to finish.
+14) ***Optionally*** (recommended for developers): copy the images and the database from the dev or production server for testing.  Images are found in ` rSENSE/public/media` and the database in `rSENSE/db/data.yml`.  Run a `rake db:load` to finish.
 
-14) Visit your new development environment by opening a web browser and going to `localhost:3000`. Create a new user by following the directions on the screen. To complete your registration, return to the terminal window in which you started the server. Your verification email will have printed there. Use the link within that email to verify your account to allow access for more than 24 hours.
+15) Visit your new development environment by opening a web browser and going to `localhost:3000`. Create a new user by following the directions on the screen. To complete your registration, return to the terminal window in which you started the server. Your verification email will have printed there. Use the link within that email to verify your account to allow access for more than 24 hours.
 
 # Deprecated Instructions:
 Make sure your version of imagemagick is 6.7.7-10. Run “convert --version” to check.
