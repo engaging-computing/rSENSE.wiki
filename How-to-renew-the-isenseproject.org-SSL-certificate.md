@@ -1,8 +1,6 @@
 # iSENSE Security Documentation
 ### How to renew the isenseproject.org SSL certificate
 
-*A list of directives authored by Joel Savitz*
-
 Prerequisites:
 
 * The ability to login to the iSENSE AWS console and ssh into the iSENSE ec2-instance
