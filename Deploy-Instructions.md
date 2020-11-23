@@ -15,8 +15,12 @@ $ cd rSENSE
 ```
 $ git pull upstream master
 ```
+3) Compile stylesheets & assets
+```
+rake assets:precompile
+.```
 
-3) Switch to the dev environment.
+4) Old AWS Instructions: Switch to the dev environment.
 ```
 $ eb use rsense-beanstalk-dev-env
 ```
