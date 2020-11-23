@@ -18,6 +18,7 @@ $ git pull upstream master
 3) Compile stylesheets & assets
 ```
 rake assets:precompile
+```
 4) Start the rails server
 ```
 rails s
