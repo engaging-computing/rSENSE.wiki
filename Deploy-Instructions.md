@@ -18,7 +18,7 @@ $ git pull upstream master
 3) Compile stylesheets & assets
 ```
 rake assets:precompile
-.```
+```
 4) Old AWS Instructions: Switch to the dev environment.
 ```
 $ eb use rsense-beanstalk-dev-env
