@@ -23,7 +23,7 @@ rake assets:precompile
 ```
 $ eb use rsense-beanstalk-dev-env
 ```
-4) Deploy.
+5) Deploy.
 ```
 $ eb deploy
 ```
