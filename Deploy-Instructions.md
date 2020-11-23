@@ -24,7 +24,7 @@ rake assets:precompile
 rails s
 ```
 
-## Old AWS Instructions 
+## III. Old AWS Instructions 
 ```
 4) Old AWS Instructions: Switch to the dev environment.
 ```
