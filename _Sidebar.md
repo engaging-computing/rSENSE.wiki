@@ -18,7 +18,7 @@
 - [Deploying](https://github.com/isenseDev/rSENSE/wiki/Deploy-Instructions)<br>
 
 **Misc**
--[Move from AWS]link
+- [Move from AWS]link
 
 **Security**
 
