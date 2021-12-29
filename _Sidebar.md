@@ -17,6 +17,9 @@
 - [Reviewing Pull Requests](https://github.com/isenseDev/rSENSE/wiki/Reviewing-Pull-Requests)
 - [Deploying](https://github.com/isenseDev/rSENSE/wiki/Deploy-Instructions)<br>
 
+**Misc**
+-[Move from AWS]link
+
 **Security**
 
 - [SSL Certificate Renewal](https://github.com/isenseDev/rSENSE/wiki/How-to-renew-the-isenseproject.org-SSL-certificate)
