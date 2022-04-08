@@ -83,6 +83,19 @@ magick identify -version
 ```
 - If this fails, follow [these](https://imagemagick.org/script/install-source.php) instructions to install ImageMagick (It comes on some versions of Linux by default)
 
+17) Signing in to a local dev environment account
+- First, use 'rails s' to start the your development server
+- Navigate to 'Register' in the top right
+- Fill out your account info
+- Click the reCAPTCHA 
+     - If you see a domain error, go [here](https://www.google.com/recaptcha/intro/index.html) as iSENSE --> Admin Console --> Settings --> Add your domain
+     - If you need the reCAPTCHA key, contact a group member and add the contents of their file to: ~/.recaptcha_key
+- Click 'Sign Up'
+- In the console with the 'rails s' process running, you should see a large portion of markup/html that got printed
+     - There should be a link with its href being your confirmation token. Follow this link to confirm your account
+- This account will only exist locally for you. Not on dev/prod
+
+
 # Deprecated Instructions:
 Make sure your version of imagemagick is 6.7.7-10. Run “convert --version” to check.
 If it isn’t you’ll have to [install it from the source](http://www.imagemagick.org/download/releases/ImageMagick-6.7.7-10.tar.xz).
