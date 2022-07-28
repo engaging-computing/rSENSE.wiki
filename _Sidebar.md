@@ -19,6 +19,7 @@
 
 **Misc**
 - [Move from AWS](https://docs.google.com/document/d/1tLbNf6F4OcMWG_kU3ONiYvY0Bqjq3Fb4HKje-ryEGag/edit?usp=sharing)
+- [Environment Variables](https://github.com/engaging-computing/rSENSE/wiki/Environment-Variables)
 
 **Security**
 
