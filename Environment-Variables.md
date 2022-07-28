@@ -1,0 +1,3 @@
+Environment variables are accessed via the ENV hash that is built-in to Ruby. The necessary environment variables for deployment are stored in the Gemfile on production and dev, but are not tracked on GitHub for security purposes. One use of the environment variables are for emailing from the isenseproject@gmail.com account for account confirmations and password resets. 
+
+2FA was enabled on the isenseproject@gmail.com account due to Google not allowing less secure apps anymore. We generated an app-specific password (talk to a senior developer for it), and use that to login to the account for the mailer.
