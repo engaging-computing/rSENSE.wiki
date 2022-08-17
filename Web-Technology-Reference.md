@@ -1,5 +1,5 @@
 ### Back-End
-First and foremost, our backend is [Ruby on Rails](http://rubyonrails.org).  You probably don't need to take a lesson on Ruby, but [Rails for Zombies](http://railsforzombies.org) is a recommended tutorial as it will get you accustomed to the various folders in the `rSENSE` directory. [The Odin Project]((https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails)) is also a great source to learn and practice important concepts on Ruby on Rails. 
+First and foremost, our backend is [Ruby on Rails](http://rubyonrails.org).  You probably don't need to take a lesson on Ruby, but [Rails for Zombies](http://railsforzombies.org) is a recommended tutorial as it will get you accustomed to the various folders in the `rSENSE` directory. [The Odin Project](https://www.theodinproject.com/paths/full-stack-ruby-on-rails/courses/ruby-on-rails) is also a great source to learn and practice important concepts on Ruby on Rails. 
 
 ### Front-End
 The web page HTML go in the `views` folder.  These are all `.html.erb` files.  They are basically HTML files, but ERB means EmBedded Ruby and allows us to do some cool stuff in that isn't possible with plain HTML.  For instance, hide some controls if the right conditions aren't met:
