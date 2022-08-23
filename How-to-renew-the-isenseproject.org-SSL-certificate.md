@@ -1,6 +1,8 @@
 # iSENSE Security Documentation
 ### How to renew the isenseproject.org SSL certificate
 
+iSENSE is no longer hosted on AWS, it is now hosted on a UMass Lowell server. We have already validated our ownership of the domain for IT. We shouldn't have to generate a new CSR, and also do not need to generate a new private key. Steps 10-13, and 15-17 apply to installing a renewed certificate (make sure to submit a ticket with IT to ask for a renewed certificate). For further reading, click [here](https://docs.google.com/document/d/1_5CVoGGruyeZmLUL6aBSwv_axNOYHKevfqS5OLruStI/edit). 
+
 Prerequisites:
 
 * The ability to login to the iSENSE AWS console and ssh into the iSENSE ec2-instance
@@ -9,7 +11,7 @@ Prerequisites:
 
 * A general idea of how public key encryption works
 
-Note: Anything enclosed in <angle brackets> is used as a placeholder to represent an identifier that is described inside the brackets, and not as a literal string to be entered
+Note: Anything enclosed in <angle brackets> is used as a placeholder to represent an identifier that is described inside the brackets, and not as a literal string to be entered.
 
 The following directives describe the protocol used to renew the isenseproject.org SSL certificate in August 2018. Assuming that the rSENSE application and its supporting technologies have not been modified since, the following directives will still accomplish the goal specified in the title.
 
