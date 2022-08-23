@@ -159,7 +159,7 @@ The following directives describe the protocol used to renew the isenseproject.o
 
     * This error can easily be fixed manually using your text editor of choice
 
-13. Redirect the output to a file named `cert_and_chain.pem` (substitute that name for `<output-filename>`) and replace the old one in `/etc/ssl/` on the isense server
+13. Redirect the output to a file named `cert_and_chain.pem` (substitute that name for `<output-filename>`) and replace the old one in the directory specified in `/etc/nginx/nginx.conf`, (ex.`/home/isense/ssl/`) on the isense server
 
 14. Replace the old cert_and_chain.pem on s3 in the isense-ssl bucket so it is placed into the correct location on deploy (see `deploy.rb` located at `isenseDev/rSENSE:/.ebextensions` in the repository)
 
