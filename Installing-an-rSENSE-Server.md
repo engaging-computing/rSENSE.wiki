@@ -41,9 +41,9 @@ sudo apt-get install rails
 sudo apt install git
 ```
 
-9) Clone your repo.<br>
+9) Fork the rSENSE repo. This creates your own copy of it owned by your GitHub profile.
+Clone your repo.<br>
 Make sure that you’re in the parent directory where you want to place the rSENSE folder.<br>
-Fork the rSENSE repo.
 ```
 git clone https://github.com/[your-username]/rSENSE.git
 cd rSENSE
